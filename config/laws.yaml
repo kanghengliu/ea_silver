@@ -1,0 +1,41 @@
+laws:
+  FERPA:
+    full_name: "Family Educational Rights and Privacy Act"
+    selectors:
+      - title: "20"
+        section: "1232g"
+
+  PPRA:
+    full_name: "Protection of Pupil Rights Amendment"
+    selectors:
+      - title: "20"
+        section: "1232h"
+
+  COPPA:
+    full_name: "Children's Online Privacy Protection Act"
+    selectors:
+      - title: "15"
+        chapter: "91"
+        sections: ["6501", "6502", "6503", "6504", "6505", "6506"]
+
+  CIPA:
+    full_name: "Children's Internet Protection Act"
+    selectors:
+      - title: "20"
+        section: "7131"
+      - title: "20"
+        section: "9134"
+        subtrees:
+          - ["f"]
+      - title: "47"
+        section: "254"
+        subtrees:
+          - ["h", "5"]
+          - ["h", "6"]
+          - ["l"]
+
+  IDEA:
+    full_name: "Individuals with Disabilities Education Act"
+    selectors:
+      - title: "20"
+        chapter: "33"

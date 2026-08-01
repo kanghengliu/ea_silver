@@ -1,0 +1,16 @@
+target_pool_size_per_law: 200
+selection_fraction: 0.50
+min_selection_score_floor: 7.0
+dev_mode_titles: ["15", "20", "47"]
+house_download_page: "https://uscode.house.gov/download/download.shtml"
+
+anthropic:
+  generator_model: "${ANTHROPIC_GENERATOR_MODEL}"
+  judge_model: "${ANTHROPIC_JUDGE_MODEL}"
+  max_retries: 4
+  request_timeout_seconds: 120
+  generation_temperature: 0.2
+  judge_temperature: 0.0
+  use_structured_outputs: true
+  use_message_batches: false
+  batch_max_requests: 5000

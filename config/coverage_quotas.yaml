@@ -1,0 +1,21 @@
+# Sampling targets per law (work plan WP-5). Percentages are guidance for the
+# sampler, not hard post-hoc filters — the deterministic validator and judge
+# remain the source of truth for eligibility.
+answer_type:
+  yes_no_min_fraction: 0.60
+  yes_no_max_fraction: 0.80
+  short_answer_min_fraction: 0.20
+  short_answer_max_fraction: 0.40
+
+max_candidates_requested_per_provision_unit: 3
+max_share_of_pool_from_single_provision: 0.08
+
+subchapter_min_representation:
+  IDEA:
+    "A": 1
+    "B": 1
+    "C": 1
+    "D": 1
+  CIPA:
+    title_20: 1
+    title_47: 1

@@ -1,0 +1,31 @@
+{
+  "release_point": "119-102",
+  "release_date": null,
+  "retrieved_at": "2026-07-31T14:31:13.912240+00:00",
+  "source_page": "https://uscode.house.gov/download/download.shtml",
+  "mode": "development",
+  "files": [
+    {
+      "filename": "xml_usc15.zip",
+      "title": "15",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/102/xml_usc15@119-102.zip",
+      "sha256": "aaf4eb0b69374ab160da244bec7f81348099016ae83ded905ded4722824e4851",
+      "bytes": 5027552
+    },
+    {
+      "filename": "xml_usc20.zip",
+      "title": "20",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/102/xml_usc20@119-102.zip",
+      "sha256": "b571dbac2820ae8de20798fc88deccb258769485055045fb20116f2b509a86a0",
+      "bytes": 3356450
+    },
+    {
+      "filename": "xml_usc47.zip",
+      "title": "47",
+      "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/102/xml_usc47@119-102.zip",
+      "sha256": "58ed087a2c3a6d028ad339ee085249917033b675c188bc7973a83d549c818da9",
+      "bytes": 995571
+    }
+  ],
+  "schema_files": []
+}

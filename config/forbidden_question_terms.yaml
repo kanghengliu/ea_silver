@@ -1,0 +1,52 @@
+# Case-insensitive phrase list checked against generated questions and answers.
+# Entries are matched as whole-phrase (word-boundary aware) substrings, not raw
+# substrings, to avoid false positives such as "paragraph" inside other words.
+
+law_names:
+  - "FERPA"
+  - "CIPA"
+  - "COPPA"
+  - "PPRA"
+  - "IDEA"
+  - "Family Educational Rights and Privacy Act"
+  - "Children's Internet Protection Act"
+  - "Children's Online Privacy Protection Act"
+  - "Protection of Pupil Rights Amendment"
+  - "Individuals with Disabilities Education Act"
+
+citation_markers:
+  - "U.S.C."
+  - "USC"
+  - "§"
+
+source_dependent_phrases:
+  - "under section"
+  - "under subsection"
+  - "under paragraph"
+  - "under this section"
+  - "under this subsection"
+  - "under this provision"
+  - "according to this provision"
+  - "according to this section"
+  - "this provision"
+  - "this section"
+  - "this subsection"
+  - "the Act"
+  - "the statute"
+  - "the law"
+  - "the code section"
+
+bare_actor_terms:
+  - "Secretary"
+  - "Commission"
+  - "Director"
+  - "the Agency"
+
+unresolved_referents:
+  - " it "
+  - " they "
+  - " them "
+  - " this "
+  - " that "
+  - "such entity"
+  - "such agency"

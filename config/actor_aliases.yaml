@@ -1,0 +1,19 @@
+FERPA:
+  "Secretary": "Secretary of Education"
+
+PPRA:
+  "Secretary": "Secretary of Education"
+
+COPPA:
+  "Commission": "Federal Trade Commission"
+
+CIPA:
+  title_20_section_7131:
+    "Secretary": "Secretary of Education"
+  title_20_section_9134:
+    "Director": "Director of the Institute of Museum and Library Services"
+  title_47_section_254:
+    "Commission": "Federal Communications Commission"
+
+IDEA:
+  "Secretary": "Secretary of Education"

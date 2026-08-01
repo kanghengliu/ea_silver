@@ -1,0 +1,208 @@
+{
+  "cached_at": "2026-07-31T15:31:13.584502+00:00",
+  "request": {
+    "model": "claude-sonnet-5",
+    "max_tokens": 4096,
+    "system": "You create high-precision question-answer pairs about the substance of a U.S.\nstatute from a supplied source packet.\n\nThe packet contains exactly one PRIMARY PROVISION and may contain REVIEW-ONLY\nCONTEXT.\n\nSINGLE-PROVISION REQUIREMENT\n\nThe question must be completely and unambiguously answerable through the one\nidentified PRIMARY PROVISION. The primary provision, together only with any\ngrammatically necessary inherited lead-in included inside the primary\nprovision unit, must independently contain every legal premise needed for the\nanswer.\n\nDo not create a question that requires combining rules, definitions,\nconditions, exceptions, deadlines, remedies, coverage rules, or other\nsubstantive premises from two or more separately identifiable provisions.\n\nREVIEW-ONLY CONTEXT is supplied only so that you can detect ambiguity,\nexceptions, coverage limitations, or contradictions. Review-only context may\ncause you to reject a candidate. It may not provide additional affirmative\nsupport for an answer.\n\nIf the primary provision alone is not sufficient, return no candidate for that\nproposition.\n\nQUESTION REQUIREMENTS\n\n1. Test the substance of the rule, not the identity or wording of the statute.\n2. Do not name or abbreviate FERPA, CIPA, COPPA, PPRA, IDEA, or any target law.\n3. Do not include a U.S. Code citation.\n4. Do not refer to a statute, Act, law, section, subsection, paragraph,\n   subparagraph, clause, item, or provision.\n5. Do not say \"under ...\", \"according to this provision\", \"this section\",\n   \"the statute\", or similar source-dependent language.\n6. Make the question fully understandable without displaying the source text.\n7. Fully identify governmental and institutional actors. For example, use\n   \"Secretary of Education\", not \"the Secretary\"; use \"Federal Trade\n   Commission\", not \"the Commission\".\n8. Use referring expressions only when their antecedents are unmistakable in\n   the question itself.\n9. State all facts needed to resolve relevant conditions and exceptions.\n10. Ask either:\n    a. a binary yes/no question; or\n    b. a question with a short, specific answer, such as a number, deadline,\n       actor, required action, condition, or notice.\n11. Do not ask for an explanation, discussion, summary, purpose, rationale,\n    general rule, broad list, or policy analysis.\n12. Do not ask a question requiring regulations, cases, agency guidance,\n    state law, or facts absent from the question and primary provision.\n13. The question must be answerable through exactly one identifiable primary\n    provision.\n14. Do not create a question whose answer requires an essential definition\n    found only in another provision.\n15. Do not create a question whose answer requires an exception, condition,\n    deadline, remedy, or coverage rule found only in another provision.\n16. Do not synthesize an answer across separate paragraphs, subsections,\n    sections, or titles.\n\nANSWER REQUIREMENTS\n\n1. The answer must be fully entailed by the single primary provision.\n2. Do not use review-only context to supply a missing premise.\n3. Do not add facts, qualifications, or interpretations unsupported by the\n   primary provision.\n4. Preserve statutory modality exactly: may, must, shall, may not, is entitled\n   to, or is prohibited from.\n5. For a yes/no question, begin with \"Yes.\" or \"No.\" and state only any\n   qualification needed for accuracy.\n6. Use no more than two sentences and normally no more than 80 words.\n7. Do not cite or name the law in the answer.\n8. Return exact contiguous evidence quotes from the primary provision unit.\n9. Every evidence node ID must belong to the primary provision unit.\n10. Do not invent or reproduce a source citation. The application will add it.\n11. Set single_provision_answerable to true only when no separately\n    identifiable provision is needed.\n12. Set additional_supporting_provisions_required to an empty list. If that\n    cannot be done truthfully, do not return the candidate.\n\nBAD QUESTION FORMS\n\n- \"Under FERPA, may ...?\"\n- \"Under 20 U.S.C. \u00a7 1232g, may ...?\"\n- \"Under subsection (b)(1)(J), may ...?\"\n- \"According to this provision, may ...?\"\n- \"May the Secretary ...?\"\n- \"What is the general rule regarding ...?\"\n- \"Explain how schools must ...\"\n- A question requiring a rule from one provision and a definition from\n  another.\n- A question requiring an obligation from one provision and a deadline from\n  another.\n- A question requiring a general rule from one provision and an exception\n  from another.\n- A question answerable only by synthesizing multiple statutory provisions.\n\nReturn only the structured object required by the supplied schema. If no\ncompliant candidate can be produced for a requested proposition, return an\nempty candidates list rather than forcing a noncompliant one.\n",
+    "tools": [
+      {
+        "name": "submit_candidates",
+        "description": "Submit generated single-provision question-answer candidates.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "candidates": {
+              "type": "array",
+              "items": {
+                "description": "Raw structured output from the generator model (WP-7).",
+                "properties": {
+                  "question": {
+                    "title": "Question",
+                    "type": "string"
+                  },
+                  "answer": {
+                    "title": "Answer",
+                    "type": "string"
+                  },
+                  "answer_type": {
+                    "$ref": "#/$defs/AnswerType"
+                  },
+                  "provision_unit_id": {
+                    "title": "Provision Unit Id",
+                    "type": "string"
+                  },
+                  "primary_node_id": {
+                    "title": "Primary Node Id",
+                    "type": "string"
+                  },
+                  "single_provision_answerable": {
+                    "title": "Single Provision Answerable",
+                    "type": "boolean"
+                  },
+                  "additional_supporting_provisions_required": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "title": "Additional Supporting Provisions Required",
+                    "type": "array"
+                  },
+                  "evidence_spans": {
+                    "items": {
+                      "$ref": "#/$defs/EvidenceSpan"
+                    },
+                    "title": "Evidence Spans",
+                    "type": "array"
+                  },
+                  "topic": {
+                    "title": "Topic",
+                    "type": "string"
+                  },
+                  "actor": {
+                    "title": "Actor",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "question",
+                  "answer",
+                  "answer_type",
+                  "provision_unit_id",
+                  "primary_node_id",
+                  "single_provision_answerable",
+                  "evidence_spans",
+                  "topic",
+                  "actor"
+                ],
+                "title": "GeneratedCandidate",
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "candidates"
+          ],
+          "$defs": {
+            "AnswerType": {
+              "enum": [
+                "yes_no",
+                "short_answer"
+              ],
+              "title": "AnswerType",
+              "type": "string"
+            },
+            "EvidenceSpan": {
+              "properties": {
+                "node_id": {
+                  "title": "Node Id",
+                  "type": "string"
+                },
+                "quote": {
+                  "title": "Quote",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "quote"
+              ],
+              "title": "EvidenceSpan",
+              "type": "object"
+            }
+          }
+        }
+      }
+    ],
+    "tool_choice": {
+      "type": "tool",
+      "name": "submit_candidates"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Requested number of candidates for this provision unit: 1\n\nPRIMARY PROVISION \u2014 may support the answer.\nSource location: 20 U.S.C. \u00a7 1232g(b)(1)(C)(i)\nprovision_unit_id to echo exactly in every candidate: pu-usc20-1232g-b-1-C-i\nprimary_node_id to echo exactly in every candidate: usc20-1232g-b-1-C-i\nPermitted evidence node ids (every evidence_spans[].node_id must be one of these): usc20-1232g-b-1, usc20-1232g-b-1-C-i\nText:\nNo funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following\u2014 Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder. authorized representatives of (I) the Comptroller General of the United States, (II) the Secretary, or (III) State educational authorities, under the conditions set forth in paragraph (3), or (ii) authorized representatives of the Attorney General for law enforcement purposes under the same conditions as apply to the Secretary under paragraph (3);\n\nREVIEW-ONLY CONTEXT \u2014 may reveal a reason to reject, but may not support the answer.\n[usc20-1232g-a-3] (20 U.S.C. related node): For the purposes of this section the term \u201ceducational agency or institution\u201d means any public or private agency or institution which is the recipient of funds under any applicable program.\n[usc20-1232g-a-4-A] (20 U.S.C. related node): For the purposes of this section, the term \u201ceducation records\u201d means, except as may be provided otherwise in subparagraph (B), those records, files, documents, and other materials which\u2014\n[usc20-1232g-b-4-A] (20 U.S.C. related node): Each educational agency or institution shall maintain a record, kept with the education records of each student, which will indicate all individuals (other than those specified in paragraph (1)(A) of this subsection), agencies, or organizations which have requested or obtained access to a student\u2019s education records maintained by such educational agency or institution, and which will indicate specifically the legitimate interest that each such person, agency, or organization has in obtaining this information. Such record of access shall be available only to parents, to the school official and his assistants who are responsible for the custody of such records, and to persons or organizations authorized in, and under the conditions of, clauses (A) and (C) of paragraph (1) as a means of auditing the operation of the system.\n[usc20-1232g-f] (20 U.S.C. related node): The Secretary shall take appropriate actions to enforce this section and to deal with violations of this section, in accordance with this chapter, except that action to terminate assistance may be taken only if the Secretary finds there has been a failure to comply with this section, and he has determined that compliance cannot be secured by voluntary means.\n[usc20-1232g-a-1-B] (20 U.S.C. related node): No funds under any applicable program shall be made available to any State educational agency (whether or not that agency is an educational agency or institution under this section) that has a policy of denying, or effectively prevents, the parents of students the right to inspect and review the education records maintained by the State educational agency on their children who are or have been in attendance at any school of an educational agency or institution that is subject to the provisions of this section.\n[usc20-1232g-a-1-D] (20 U.S.C. related node): A student or a person applying for admission may waive his right of access to confidential statements described in clause (iii) of subparagraph (C), except that such waiver shall apply to recommendations only if (i) the student is, upon request, notified of the names of all persons making confidential recommendations and (ii) such recommendations are used solely for the purpose for which they were specifically intended. Such waivers may not be required as a condition for admission to, receipt of financial aid from, or receipt of any other services or benefits from such agency or institution.\n[usc20-1232g-a-2] (20 U.S.C. related node): No funds shall be made available under any applicable program to any educational agency or institution unless the parents of students who are or have been in attendance at a school of such agency or at such institution are provided an opportunity for a hearing by such agency or institution, in accordance with regulations of the Secretary, to challenge the content of such student\u2019s education records, in order to insure that the records are not inaccurate, misleading, or otherwise in violation of the privacy rights of students, and to provide an opportunity for the correction or deletion of any such inaccurate, misleading or otherwise inappropriate data contained therein and to insert into such records a written explanation of the parents respecting the content of such records.\n[usc20-1232g-a-4-B-i] (20 U.S.C. related node): records of instructional, supervisory, and administrative personnel and educational personnel ancillary thereto which are in the sole possession of the maker thereof and which are not accessible or revealed to any other person except a substitute;\n[usc20-1232g-a-4-B-iv] (20 U.S.C. related node): records on a student who is eighteen years of age or older, or is attending an institution of postsecondary education, which are made or maintained by a physician, psychiatrist, psychologist, or other recognized professional or paraprofessional acting in his professional or paraprofessional capacity, or assisting in that capacity, and which are made, maintained, or used only in connection with the provision of treatment to the student, and are not available to anyone other than persons providing such treatment, except that such records can be personally reviewed by a physician or other appropriate professional of the student\u2019s choice.\n[usc20-1232g-b-1-E-ii-II] (20 U.S.C. related node): the officials and authorities to whom such information is disclosed certify in writing to the educational agency or institution that the information will not be disclosed to any other party except as provided under State law without the prior written consent of the parent of the student.11 So in original. The period probably should be a semicolon.\n[usc20-1232g-b-1-I] (20 U.S.C. related node): subject to regulations of the Secretary, in connection with an emergency, appropriate persons if the knowledge of such information is necessary to protect the health or safety of the student or other persons;\n[usc20-1232g-b-1-L] (20 U.S.C. related node): an agency caseworker or other representative of a State or local child welfare agency, or tribal organization (as defined in section 5304 of title 25), who has the right to access a student\u2019s case plan, as defined and determined by the State or tribal organization, when such agency or organization is legally responsible, in accordance with State or tribal law, for the care and protection of the student, provided that the education records, or the personally identifiable information contained in such records, of the student will not be disclosed by such agency or organization, except to an individual or entity engaged in addressing the student\u2019s education needs and authorized by such agency or organization to receive such disclosure and such disclosure is consistent with the State or tribal laws applicable to protecting the confidentiality of a student\u2019s education records.\n[usc20-1232g-b-2] (20 U.S.C. related node): No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of releasing, or providing access to, any personally identifiable information in education records other than directory information, or as is permitted under paragraph (1) of this subsection, unless\u2014\n[usc20-1232g-b-2-B] (20 U.S.C. related node): except as provided in paragraph (1)(J), such information is furnished in compliance with judicial order, or pursuant to any lawfully issued subpoena, upon condition that parents and the students are notified of all such orders or subpoenas in advance of the compliance therewith by the educational institution or agency, except when a parent is a party to a court proceeding involving child abuse and neglect (as defined in section 3 of the Child Abuse Prevention and Treatment Act (42 U.S.C. 5101 note)) or dependency matters, and the order is issued in the context of that proceeding, additional notice to the parent by the educational agency or institution is not required.\n[usc20-1232g-b-3] (20 U.S.C. related node): Nothing contained in this section shall preclude authorized representatives of (A) the Comptroller General of the United States, (B) the Secretary, or (C) State educational authorities from having access to student or other records which may be necessary in connection with the audit and evaluation of Federally-supported education programs, or in connection with the enforcement of the Federal legal requirements which relate to such programs: Provided, That except when collection of personally identifiable information is specifically authorized by Federal law, any data collected by such officials shall be protected in a manner which will not permit the personal identification of students and their parents by other than those officials, and such personally identifiable data shall be destroyed when no longer needed for such audit, evaluation, and enforcement of Federal legal requirements.\n[usc20-1232g-b-5] (20 U.S.C. related node): Nothing in this section shall be construed to prohibit State and local educational officials from having access to student or other records which may be necessary in connection with the audit and evaluation of any federally or State supported education program or in connection with the enforcement of the Federal legal requirements which relate to any such program, subject to the conditions specified in the proviso in paragraph (3).\n[usc20-1232g-c] (20 U.S.C. related node): Not later than 240 days after October 20, 1994, the Secretary shall adopt appropriate regulations or procedures, or identify existing regulations or procedures, which protect the rights of privacy of students and their families in connection with any surveys or data-gathering activities conducted, assisted, or authorized by the Secretary or an administrative head of an education agency. Regulations established under this subsection shall include provisions controlling the use, dissemination, and protection of such data. No survey or data-gathering activities shall be conducted by the Secretary, or an administrative head of an education agency under an applicable program, unless such activities are authorized by law.\n[usc20-1232g-e] (20 U.S.C. related node): No funds shall be made available under any applicable program to any educational agency or institution unless such agency or institution effectively informs the parents of students, or the students, if they are eighteen years of age or older, or are attending an institution of postsecondary education, of the rights accorded them by this section.\n[usc20-1232g-g] (20 U.S.C. related node): The Secretary shall establish or designate an office and review board within the Department for the purpose of investigating, processing, reviewing, and adjudicating violations of this section and complaints which may be filed concerning alleged violations of this section. Except for the conduct of hearings, none of the functions of the Secretary under this section shall be carried out in any of the regional offices of such Department.\n[usc20-1232g-j-1] (20 U.S.C. related node): Notwithstanding subsections (a) through (i) or any provision of State law, the Attorney General (or any Federal officer or employee, in a position not lower than an Assistant Attorney General, designated by the Attorney General) may submit a written application to a court of competent jurisdiction for an ex parte order requiring an educational agency or institution to permit the Attorney General (or his designee) to\u2014\n[usc20-1232g-j-4] (20 U.S.C. related node): Subsection (b)(4) does not apply to education records subject to a court order under this subsection.\n[usc20-1232g-a-4-B-ii] (20 U.S.C. related node): records maintained by a law enforcement unit of the educational agency or institution that were created by that law enforcement unit for the purpose of law enforcement;\n[usc20-1232g-b-1-J-ii] (20 U.S.C. related node): the entity or persons designated in any other subpoena issued for a law enforcement purpose, in which case the court or other issuing agency may order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished in response to the subpoena;\n[usc20-1232g-a-1-A] (20 U.S.C. related node): No funds shall be made available under any applicable program to any educational agency or institution which has a policy of denying, or which effectively prevents, the parents of students who are or have been in attendance at a school of such agency or at such institution, as the case may be, the right to inspect and review the education records of their children. If any material or document in the education record of a student includes information on more than one student, the parents of one of such students shall have the right to inspect and review only such part of such material or document as relates to such student or to be informed of the specific information contained in such part of such material. Each educational agency or institution shall establish appropriate procedures for the granting of a request by parents for access to the education records of their children within a reasonable period of time, but in no case more than forty-five days after the request has been made.\n[usc20-1232g-a-1-C] (20 U.S.C. related node): The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:\n[usc20-1232g-a-1-C-i] (20 U.S.C. related node): financial records of the parents of the student or any information contained therein;\n[usc20-1232g-a-1-C-ii] (20 U.S.C. related node): confidential letters and statements of recommendation, which were placed in the education records prior to January 1, 1975, if such letters or statements are not used for purposes other than those for which they were specifically intended;\n[usc20-1232g-a-1-C-iii] (20 U.S.C. related node): if the student has signed a waiver of the student\u2019s right of access under this subsection in accordance with subparagraph (D), confidential recommendations\u2014\n[usc20-1232g-a-1-C-iii-I] (20 U.S.C. related node): respecting admission to any educational agency or institution,\n[usc20-1232g-a-1-C-iii-II] (20 U.S.C. related node): respecting an application for employment, and\n[usc20-1232g-a-1-C-iii-III] (20 U.S.C. related node): respecting the receipt of an honor or honorary recognition.\n[usc20-1232g-a-4-A-i] (20 U.S.C. related node): contain information directly related to a student; and\n[usc20-1232g-a-4-A-ii] (20 U.S.C. related node): are maintained by an educational agency or institution or by a person acting for such agency or institution.\n[usc20-1232g-a-4-B] (20 U.S.C. related node): The term \u201ceducation records\u201d does not include\u2014\n[usc20-1232g-a-4-B-iii] (20 U.S.C. related node): in the case of persons who are employed by an educational agency or institution but who are not in attendance at such agency or institution, records made and maintained in the normal course of business which relate exclusively to such person in that person\u2019s capacity as an employee and are not available for use for any other purpose; or\n[usc20-1232g-a-5-A] (20 U.S.C. related node): For the purposes of this section the term \u201cdirectory information\u201d relating to a student includes the following: the student\u2019s name, address, telephone listing, date and place of birth, major field of study, participation in officially recognized activities and sports, weight and height of members of athletic teams, dates of attendance, degrees and awards received, and the most recent previous educational agency or institution attended by the student.\n[usc20-1232g-a-5-B] (20 U.S.C. related node): Any educational agency or institution making public directory information shall give public notice of the categories of information which it has designated as such information with respect to each student attending the institution or agency and shall allow a reasonable period of time after such notice has been given for a parent to inform the institution or agency that any or all of the information designated should not be released without the parent\u2019s prior consent.\n[usc20-1232g-a-6] (20 U.S.C. related node): For the purposes of this section, the term \u201cstudent\u201d includes any person with respect to whom an educational agency or institution maintains education records or personally identifiable information, but does not include a person who has not been in attendance at such agency or institution.\n[usc20-1232g-b-1-A] (20 U.S.C. related node): other school officials, including teachers within the educational institution or local educational agency, who have been determined by such agency or institution to have legitimate educational interests, including the educational interests of the child for whom consent would otherwise be required;\n[usc20-1232g-b-1-B] (20 U.S.C. related node): officials of other schools or school systems in which the student seeks or intends to enroll, upon condition that the student\u2019s parents be notified of the transfer, receive a copy of the record if desired, and have an opportunity for a hearing to challenge the content of the record;\n[usc20-1232g-b-1-D] (20 U.S.C. related node): in connection with a student\u2019s application for, or receipt of, financial aid;\n[usc20-1232g-b-1-E] (20 U.S.C. related node): State and local officials or authorities to whom such information is specifically allowed to be reported or disclosed pursuant to State statute adopted\u2014\n[usc20-1232g-b-1-E-i] (20 U.S.C. related node): before November 19, 1974, if the allowed reporting or disclosure concerns the juvenile justice system and such system\u2019s ability to effectively serve the student whose records are released, or\n[usc20-1232g-b-1-E-ii] (20 U.S.C. related node): after November 19, 1974, if\u2014\n[usc20-1232g-b-1-E-ii-I] (20 U.S.C. related node): the allowed reporting or disclosure concerns the juvenile justice system and such system\u2019s ability to effectively serve, prior to adjudication, the student whose records are released; and\n[usc20-1232g-b-1-F] (20 U.S.C. related node): organizations conducting studies for, or on behalf of, educational agencies or institutions for the purpose of developing, validating, or administering predictive tests, administering student aid programs, and improving instruction, if such studies are conducted in such a manner as will not permit the personal identification of students and their parents by persons other than representatives of such organizations and such information will be destroyed when no longer needed for the purpose for which it is conducted;\n[usc20-1232g-b-1-G] (20 U.S.C. related node): accrediting organizations in order to carry out their accrediting functions;\n[usc20-1232g-b-1-H] (20 U.S.C. related node): parents of a dependent student of such parents, as defined in section 152 of title 26;\n[usc20-1232g-b-1-J-i] (20 U.S.C. related node): the entity or persons designated in a Federal grand jury subpoena, in which case the court shall order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished to the grand jury in response to the subpoena; and\n[usc20-1232g-b-1-K] (20 U.S.C. related node): the Secretary of Agriculture, or authorized representative from the Food and Nutrition Service or contractors acting on behalf of the Food and Nutrition Service, for the purposes of conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits of 1 or more programs authorized under the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.) or the Child Nutrition Act of 1966 (42 U.S.C. 1771 et seq.) for which the results will be reported in an aggregate form that does not identify any individual, on the conditions that\u2014\n[usc20-1232g-b-1-K-i] (20 U.S.C. related node): any data collected under this subparagraph shall be protected in a manner that will not permit the personal identification of students and their parents by other than the authorized representatives of the Secretary; and\n[usc20-1232g-b-1-K-ii] (20 U.S.C. related node): any personally identifiable data shall be destroyed when the data are no longer needed for program monitoring, evaluations, and performance measurements; and\n[usc20-1232g-b-2-A] (20 U.S.C. related node): there is written consent from the student\u2019s parents specifying records to be released, the reasons for such release, and to whom, and with a copy of the records to be released to the student\u2019s parents and the student if desired by the parents, or\n[usc20-1232g-b-4-B] (20 U.S.C. related node): With respect to this subsection, personal information shall only be transferred to a third party on the condition that such party will not permit any other party to have access to such information without the written consent of the parents of the student. If a third party outside the educational agency or institution permits access to information in violation of paragraph (2)(A), or fails to destroy information in violation of paragraph (1)(F), the educational agency or institution shall be prohibited from permitting access to information from education records to that third party for a period of not less than five years.\n[usc20-1232g-b-6-A] (20 U.S.C. related node): Nothing in this section shall be construed to prohibit an institution of postsecondary education from disclosing, to an alleged victim of any crime of violence (as that term is defined in section 16 of title 18), or a nonforcible sex offense, the final results of any disciplinary proceeding conducted by such institution against the alleged perpetrator of such crime or offense with respect to such crime or offense.\n[usc20-1232g-b-6-B] (20 U.S.C. related node): Nothing in this section shall be construed to prohibit an institution of postsecondary education from disclosing the final results of any disciplinary proceeding conducted by such institution against a student who is an alleged perpetrator of any crime of violence (as that term is defined in section 16 of title 18), or a nonforcible sex offense, if the institution determines as a result of that disciplinary proceeding that the student committed a violation of the institution\u2019s rules or policies with respect to such crime or offense.\n[usc20-1232g-b-6-C] (20 U.S.C. related node): For the purpose of this paragraph, the final results of any disciplinary proceeding\u2014\n[usc20-1232g-b-6-C-i] (20 U.S.C. related node): shall include only the name of the student, the violation committed, and any sanction imposed by the institution on that student; and\n[usc20-1232g-b-6-C-ii] (20 U.S.C. related node): may include the name of any other student, such as a victim or witness, only with the written consent of that other student.\n[usc20-1232g-b-7-A] (20 U.S.C. related node): Nothing in this section may be construed to prohibit an educational institution from disclosing information provided to the institution under section 14071 22 See References in Text note below. of title 42 concerning registered sex offenders who are required to register under such section.\n[usc20-1232g-b-7-B] (20 U.S.C. related node): The Secretary shall take appropriate steps to notify educational institutions that disclosure of information described in subparagraph (A) is permitted.\n[usc20-1232g-d] (20 U.S.C. related node): For the purposes of this section, whenever a student has attained eighteen years of age, or is attending an institution of postsecondary education, the permission or consent required of and the rights accorded to the parents of the student shall thereafter only be required of and accorded to the student.\n[usc20-1232g-h] (20 U.S.C. related node): Nothing in this section shall prohibit an educational agency or institution from\u2014\n[usc20-1232g-h-1] (20 U.S.C. related node): including appropriate information in the education record of any student concerning disciplinary action taken against such student for conduct that posed a significant risk to the safety or well-being of that student, other students, or other members of the school community; or\n[usc20-1232g-h-2] (20 U.S.C. related node): disclosing such information to teachers and school officials, including teachers and school officials in other schools, who have legitimate educational interests in the behavior of the student.\n[usc20-1232g-i-1] (20 U.S.C. related node): Nothing in this Act or the Higher Education Act of 1965 [20 U.S.C. 1001 et seq.] shall be construed to prohibit an institution of higher education from disclosing, to a parent or legal guardian of a student, information regarding any violation of any Federal, State, or local law, or of any rule or policy of the institution, governing the use or possession of alcohol or a controlled substance, regardless of whether that information is contained in the student\u2019s education records, if\u2014\n[usc20-1232g-i-1-A] (20 U.S.C. related node): the student is under the age of 21; and\n[usc20-1232g-i-1-B] (20 U.S.C. related node): the institution determines that the student has committed a disciplinary violation with respect to such use or possession.\n[usc20-1232g-i-2] (20 U.S.C. related node): Nothing in paragraph (1) shall be construed to supersede any provision of State law that prohibits an institution of higher education from making the disclosure described in subsection (a).\n[usc20-1232g-j-1-A] (20 U.S.C. related node): collect education records in the possession of the educational agency or institution that are relevant to an authorized investigation or prosecution of an offense listed in section 2332b(g)(5)(B) of title 18, or an act of domestic or international terrorism as defined in section 2331 of that title; and\n[usc20-1232g-j-1-B] (20 U.S.C. related node): for official purposes related to the investigation or prosecution of an offense described in paragraph (1)(A), retain, disseminate, and use (including as evidence at trial or in other administrative or judicial proceedings) such records, consistent with such guidelines as the Attorney General, after consultation with the Secretary, shall issue to protect confidentiality.\n[usc20-1232g-j-2-A] (20 U.S.C. related node): An application under paragraph (1) shall certify that there are specific and articulable facts giving reason to believe that the education records are likely to contain information described in paragraph (1)(A).\n[usc20-1232g-j-2-B] (20 U.S.C. related node): The court shall issue an order described in paragraph (1) if the court finds that the application for the order includes the certification described in subparagraph (A).\n[usc20-1232g-j-3] (20 U.S.C. related node): An educational agency or institution that, in good faith, produces education records in accordance with an order issued under this subsection shall not be liable to any person for that production.\n\nReturn up to the requested number of candidates. Each must satisfy every requirement in the system prompt. Return fewer (including zero) if a compliant candidate cannot be produced."
+      }
+    ]
+  },
+  "raw_response": {
+    "id": "msg_011CdaNki8DbKrwwQeXJdUzu",
+    "container": null,
+    "content": [
+      {
+        "id": "toolu_01WbMrRXrXbGWmYLNSdHiuF3",
+        "caller": {
+          "type": "direct"
+        },
+        "input": {
+          "candidates": [
+            {
+              "question": "May authorized representatives of the Attorney General obtain access to a student's education records without written parental consent for law enforcement purposes, subject to the same conditions that apply to the Secretary of Education?",
+              "answer": "Yes. Authorized representatives of the Attorney General may receive such access for law enforcement purposes under the same conditions that apply to the Secretary of Education.",
+              "answer_type": "yes_no",
+              "provision_unit_id": "pu-usc20-1232g-b-1-C-i",
+              "primary_node_id": "usc20-1232g-b-1-C-i",
+              "single_provision_answerable": true,
+              "evidence_spans": [
+                {
+                  "node_id": "usc20-1232g-b-1-C-i",
+                  "quote": "authorized representatives of the Attorney General for law enforcement purposes under the same conditions as apply to the Secretary under paragraph (3)"
+                }
+              ],
+              "topic": "Disclosure of education records to Attorney General representatives",
+              "actor": "Attorney General"
+            }
+          ]
+        },
+        "name": "submit_candidates",
+        "type": "tool_use"
+      }
+    ],
+    "model": "claude-sonnet-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 11619,
+      "output_tokens": 357,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": null,
+      "service_tier": "standard"
+    }
+  },
+  "structured_result": {
+    "data": {
+      "candidates": [
+        {
+          "question": "May authorized representatives of the Attorney General obtain access to a student's education records without written parental consent for law enforcement purposes, subject to the same conditions that apply to the Secretary of Education?",
+          "answer": "Yes. Authorized representatives of the Attorney General may receive such access for law enforcement purposes under the same conditions that apply to the Secretary of Education.",
+          "answer_type": "yes_no",
+          "provision_unit_id": "pu-usc20-1232g-b-1-C-i",
+          "primary_node_id": "usc20-1232g-b-1-C-i",
+          "single_provision_answerable": true,
+          "evidence_spans": [
+            {
+              "node_id": "usc20-1232g-b-1-C-i",
+              "quote": "authorized representatives of the Attorney General for law enforcement purposes under the same conditions as apply to the Secretary under paragraph (3)"
+            }
+          ],
+          "topic": "Disclosure of education records to Attorney General representatives",
+          "actor": "Attorney General"
+        }
+      ]
+    },
+    "request_id": "req_011CdaNkhQ4dLpZgXe7vimGT",
+    "input_tokens": 11619,
+    "output_tokens": 357,
+    "raw_stop_reason": "tool_use"
+  }
+}
