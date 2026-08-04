@@ -1,0 +1,2215 @@
+{
+ "law_id": "FERPA",
+ "law_full_name": "Family Educational Rights and Privacy Act",
+ "release_point": "119-102",
+ "questions": [
+  {
+   "id": "Q1",
+   "title": "Self-reference to the law",
+   "text": "Does the question name or abbreviate the target law, include a citation or section symbol (e.g., \"§,\" \"U.S.C.\"), or otherwise refer to a statute, Act, section, subsection, paragraph, clause, item, or provision?",
+   "codes": []
+  },
+  {
+   "id": "Q2",
+   "title": "Self-containment of the question",
+   "text": "Read the question alone, without the statute. Does it fail to fully identify itself — either because an actor or pronoun has no single unmistakable antecedent, or because it omits a fact needed to know whether a condition or exception applies?",
+   "codes": []
+  },
+  {
+   "id": "Q3",
+   "title": "Answer format",
+   "text": "Does the question call for a long explanation, summary, or general/policy discussion, or otherwise fail to have a binary (\"yes\" vs. \"no\") or short, specific correct answer?",
+   "codes": []
+  },
+  {
+   "id": "Q4",
+   "title": "Answer correctness against the primary provision",
+   "text": "Given only the primary provision's text (and surrounding context), does the stated answer fail to follow directly from it — because it isn't entailed, it drops a condition or negation that would change the result, or another provision contradicts or materially narrows it for the stated facts?",
+   "codes": []
+  },
+  {
+   "id": "Q5",
+   "title": "Independent sufficiency of the primary provision",
+   "text": "Does answering the question require anything beyond the primary provision by itself — non-U.S.-Code authority (regulation, case, agency guidance, state law), a second identifiable Code provision, or an essential definition, exception, condition, deadline, or coverage rule that lives only outside the primary provision?",
+   "codes": []
+  }
+ ],
+ "items": [
+  {
+   "id": "ferpa-ddc35ab383f6",
+   "question": "If a court orders an educational institution not to disclose the existence of a federal grand jury subpoena served on it for education records, for how long or under what standard must that order be justified?",
+   "answer": "The court must find good cause shown before ordering the educational agency or institution not to disclose the existence or contents of the subpoena or any information furnished in response to it.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(1)(J)(i)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(J)(i)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(J)(i)",
+      "heading": null,
+      "text": "the entity or persons designated in a Federal grand jury subpoena, in which case the court shall order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished to the grand jury in response to the subpoena; and",
+      "highlights": [
+       [
+        67,
+        432
+       ]
+      ]
+     }
+    ],
+    "word_count": 170
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-J-i",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_J_i"
+   }
+  },
+  {
+   "id": "ferpa-765421ce0ec9",
+   "question": "Must an educational agency provide parents with an opportunity for a hearing to challenge the content of their child's education records?",
+   "answer": "Yes. Funding is withheld from an educational agency or institution unless it provides parents an opportunity for a hearing, conducted according to Secretary of Education regulations, to challenge the content of their child's education records and to seek correction, deletion, or insertion of a written explanation regarding inaccurate, misleading, or otherwise inappropriate data.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(2)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(2)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(2)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution unless the parents of students who are or have been in attendance at a school of such agency or at such institution are provided an opportunity for a hearing by such agency or institution, in accordance with regulations of the Secretary, to challenge the content of such student’s education records, in order to insure that the records are not inaccurate, misleading, or otherwise in violation of the privacy rights of students, and to provide an opportunity for the correction or deletion of any such inaccurate, misleading or otherwise inappropriate data contained therein and to insert into such records a written explanation of the parents respecting the content of such records.",
+      "highlights": [
+       [
+        0,
+        401
+       ]
+      ]
+     }
+    ],
+    "word_count": 126
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-2",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_2"
+   }
+  },
+  {
+   "id": "ferpa-d007e34a5e92",
+   "question": "Must a record contain information directly related to a student in order to qualify as part of that student's education records?",
+   "answer": "Yes. Such records must contain information directly related to a student to qualify as education records.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(4)(A)(i)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(4)(A)(i)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(4)(A)",
+      "heading": null,
+      "text": "For the purposes of this section, the term “education records” means, except as may be provided otherwise in subparagraph (B), those records, files, documents, and other materials which—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(a)(4)(A)(i)",
+      "heading": null,
+      "text": "contain information directly related to a student; and",
+      "highlights": [
+       [
+        0,
+        49
+       ]
+      ]
+     }
+    ],
+    "word_count": 36
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-4-A-i",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_4_A_i"
+   }
+  },
+  {
+   "id": "ferpa-bc072ccbe205",
+   "question": "If an educational agency or institution has a policy of providing access to personally identifiable information from education records to persons not otherwise permitted, will it lose eligibility for funds under an applicable program, regardless of any exceptions to that policy?",
+   "answer": "Yes. Funds will not be made available to an educational agency or institution that has a policy or practice of releasing or providing access to personally identifiable information in education records, other than directory information or as otherwise permitted, unless certain conditions are met.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(2)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(2)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(2)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of releasing, or providing access to, any personally identifiable information in education records other than directory information, or as is permitted under paragraph (1) of this subsection, unless—",
+      "highlights": [
+       [
+        0,
+        333
+       ]
+      ]
+     }
+    ],
+    "word_count": 50
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-2",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_2"
+   }
+  },
+  {
+   "id": "ferpa-a957b52ae3fc",
+   "question": "For students attending institutions of postsecondary education, which sentence's operation is limited so that it does not make certain materials available to them?",
+   "answer": "The first sentence of the provision granting parents the right to inspect and review their children's education records is limited so that it does not make certain listed materials available to postsecondary students.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     }
+    ],
+    "word_count": 22
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C"
+   }
+  },
+  {
+   "id": "ferpa-b9ef73b31d49",
+   "question": "Can authorized representatives of the Comptroller General of the United States be given access to a student's personally identifiable education records without written parental consent?",
+   "answer": "Yes. Authorized representatives of the Comptroller General of the United States are among the parties to whom such records may be released without written parental consent, subject to the conditions set forth elsewhere for such disclosures.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(C)(i)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(C)(i)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(C)(i)",
+      "heading": null,
+      "text": "authorized representatives of (I) the Comptroller General of the United States, (II) the Secretary, or (III) State educational authorities, under the conditions set forth in paragraph (3), or (ii) authorized representatives of the Attorney General for law enforcement purposes under the same conditions as apply to the Secretary under paragraph (3);",
+      "highlights": [
+       [
+        0,
+        187
+       ]
+      ]
+     }
+    ],
+    "word_count": 148
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-C-i",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_C_i"
+   }
+  },
+  {
+   "id": "ferpa-899887983212",
+   "question": "Does the general definition of education records apply except as otherwise provided for certain excluded categories of records?",
+   "answer": "Yes. The definition applies except as may be provided otherwise for certain records excluded elsewhere from that definition.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(4)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(4)(A)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(4)(A)",
+      "heading": null,
+      "text": "For the purposes of this section, the term “education records” means, except as may be provided otherwise in subparagraph (B), those records, files, documents, and other materials which—",
+      "highlights": [
+       [
+        70,
+        125
+       ]
+      ]
+     }
+    ],
+    "word_count": 28
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-4-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_4_A"
+   }
+  },
+  {
+   "id": "ferpa-a7764546d2b0",
+   "question": "May an educational agency release a student's personally identifiable information without written parental consent when the disclosure is made in connection with the student's application for financial aid?",
+   "answer": "Yes. Disclosure without written parental consent is permitted when it is made in connection with a student's application for, or receipt of, financial aid.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(D)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(D)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(D)",
+      "heading": null,
+      "text": "in connection with a student’s application for, or receipt of, financial aid;",
+      "highlights": [
+       [
+        0,
+        77
+       ]
+      ]
+     }
+    ],
+    "word_count": 109
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-D",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_D"
+   }
+  },
+  {
+   "id": "ferpa-fa5b5bebb308",
+   "question": "If a confidential letter of recommendation was placed in a student's education records before January 1, 1975, and is used only for the purpose for which it was specifically intended, must an institution of postsecondary education make that letter available to the student?",
+   "answer": "No. Such confidential letters and statements of recommendation placed in the education records before January 1, 1975 are excluded from the required access, so long as they are not used for purposes other than those for which they were specifically intended.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(ii)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(ii)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(ii)",
+      "heading": null,
+      "text": "confidential letters and statements of recommendation, which were placed in the education records prior to January 1, 1975, if such letters or statements are not used for purposes other than those for which they were specifically intended;",
+      "highlights": [
+       [
+        0,
+        239
+       ]
+      ]
+     }
+    ],
+    "word_count": 59
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-ii",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_ii"
+   }
+  },
+  {
+   "id": "ferpa-ac624ec73288",
+   "question": "Does the funding restriction on a State educational agency that denies parents the right to inspect their children's education records apply even if that agency does not itself qualify as an educational agency or institution?",
+   "answer": "Yes. The funding restriction applies to a State educational agency regardless of whether that agency is itself an educational agency or institution, so long as it has a policy of denying or effectively preventing parental inspection rights for records on children who attended a covered school.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(B)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(B)",
+      "heading": null,
+      "text": "No funds under any applicable program shall be made available to any State educational agency (whether or not that agency is an educational agency or institution under this section) that has a policy of denying, or effectively prevents, the parents of students the right to inspect and review the education records maintained by the State educational agency on their children who are or have been in attendance at any school of an educational agency or institution that is subject to the provisions of this section.",
+      "highlights": [
+       [
+        65,
+        181
+       ]
+      ]
+     }
+    ],
+    "word_count": 85
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_B"
+   }
+  },
+  {
+   "id": "ferpa-a1131abad975",
+   "question": "When personally identifiable data has been disclosed to the Secretary of Agriculture or a Food and Nutrition Service representative for conducting program monitoring, evaluations, and performance measurements of school nutrition programs, is that data required to be destroyed once it is no longer needed for those purposes?",
+   "answer": "Yes. Any personally identifiable data disclosed for this purpose must be destroyed when the data are no longer needed for program monitoring, evaluations, and performance measurements.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(K)(ii)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(K)(ii)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "lead_in",
+      "label": "(b)(1)(K)",
+      "heading": null,
+      "text": "the Secretary of Agriculture, or authorized representative from the Food and Nutrition Service or contractors acting on behalf of the Food and Nutrition Service, for the purposes of conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits of 1 or more programs authorized under the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.) or the Child Nutrition Act of 1966 (42 U.S.C. 1771 et seq.) for which the results will be reported in an aggregate form that does not identify any individual, on the conditions that—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(K)(ii)",
+      "heading": null,
+      "text": "any personally identifiable data shall be destroyed when the data are no longer needed for program monitoring, evaluations, and performance measurements; and",
+      "highlights": [
+       [
+        0,
+        152
+       ]
+      ]
+     }
+    ],
+    "word_count": 222
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-K-ii",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_K_ii"
+   }
+  },
+  {
+   "id": "ferpa-2ad33ad0ad68",
+   "question": "Under what condition may a state or tribal child welfare agency caseworker who has the right to access a student's case plan further disclose the student's education records without written parental consent?",
+   "answer": "Only to an individual or entity engaged in addressing the student's education needs who is authorized by the agency or organization to receive the disclosure, and only if the disclosure is consistent with the applicable State or tribal laws protecting the confidentiality of a student's education records.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(1)(L)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(L)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(L)",
+      "heading": null,
+      "text": "an agency caseworker or other representative of a State or local child welfare agency, or tribal organization (as defined in section 5304 of title 25), who has the right to access a student’s case plan, as defined and determined by the State or tribal organization, when such agency or organization is legally responsible, in accordance with State or tribal law, for the care and protection of the student, provided that the education records, or the personally identifiable information contained in such records, of the student will not be disclosed by such agency or organization, except to an individual or entity engaged in addressing the student’s education needs and authorized by such agency or organization to receive such disclosure and such disclosure is consistent with the State or tribal laws applicable to protecting the confidentiality of a student’s education records.",
+      "highlights": [
+       [
+        421,
+        883
+       ]
+      ]
+     }
+    ],
+    "word_count": 236
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-L",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_L"
+   }
+  },
+  {
+   "id": "ferpa-a974460a13e1",
+   "question": "For what stated purposes may education records be disclosed without parental written consent to the Secretary of Agriculture or an authorized representative of the Food and Nutrition Service?",
+   "answer": "They may be disclosed for conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits under the Richard B. Russell National School Lunch Act or the Child Nutrition Act of 1966, with results reported only in aggregate form that does not identify any individual.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(1)(K)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(K)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(K)",
+      "heading": null,
+      "text": "the Secretary of Agriculture, or authorized representative from the Food and Nutrition Service or contractors acting on behalf of the Food and Nutrition Service, for the purposes of conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits of 1 or more programs authorized under the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.) or the Child Nutrition Act of 1966 (42 U.S.C. 1771 et seq.) for which the results will be reported in an aggregate form that does not identify any individual, on the conditions that—",
+      "highlights": [
+       [
+        162,
+        632
+       ]
+      ]
+     }
+    ],
+    "word_count": 200
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-K",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_K"
+   }
+  },
+  {
+   "id": "ferpa-ea6eb2d2dca4",
+   "question": "When authorized representatives of the Food and Nutrition Service collect data under this arrangement for program monitoring, evaluations, and performance measurements, who besides authorized representatives of the Secretary of Agriculture may be permitted to personally identify the students and parents involved from that data?",
+   "answer": "No one else; the data must be protected so that no one other than authorized representatives of the Secretary of Agriculture can personally identify the students and their parents.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(1)(K)(i)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(K)(i)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "lead_in",
+      "label": "(b)(1)(K)",
+      "heading": null,
+      "text": "the Secretary of Agriculture, or authorized representative from the Food and Nutrition Service or contractors acting on behalf of the Food and Nutrition Service, for the purposes of conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits of 1 or more programs authorized under the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.) or the Child Nutrition Act of 1966 (42 U.S.C. 1771 et seq.) for which the results will be reported in an aggregate form that does not identify any individual, on the conditions that—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(K)(i)",
+      "heading": null,
+      "text": "any data collected under this subparagraph shall be protected in a manner that will not permit the personal identification of students and their parents by other than the authorized representatives of the Secretary; and",
+      "highlights": [
+       [
+        0,
+        214
+       ]
+      ]
+     }
+    ],
+    "word_count": 234
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-K-i",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_K_i"
+   }
+  },
+  {
+   "id": "ferpa-ccf01ab7153c",
+   "question": "If a student's education record document contains information about that student and also about a different student, is the first student's parent entitled to inspect the parts of the document relating to the other student?",
+   "answer": "No. The parent has the right to inspect and review only the part of the material or document that relates to their own child, or to be informed of the specific information contained in that part.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(A)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(A)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy of denying, or which effectively prevents, the parents of students who are or have been in attendance at a school of such agency or at such institution, as the case may be, the right to inspect and review the education records of their children. If any material or document in the education record of a student includes information on more than one student, the parents of one of such students shall have the right to inspect and review only such part of such material or document as relates to such student or to be informed of the specific information contained in such part of such material. Each educational agency or institution shall establish appropriate procedures for the granting of a request by parents for access to the education records of their children within a reasonable period of time, but in no case more than forty-five days after the request has been made.",
+      "highlights": [
+       [
+        480,
+        715
+       ]
+      ]
+     }
+    ],
+    "word_count": 172
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_A"
+   }
+  },
+  {
+   "id": "ferpa-5f8b5fdb7c53",
+   "question": "At institutions of postsecondary education, are students entitled to access their parents' financial records or information contained in those records as part of their right to inspect education records?",
+   "answer": "No. The general right of students to inspect and review education records does not extend to financial records of their parents or any information contained therein.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(i)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(i)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(i)",
+      "heading": null,
+      "text": "financial records of the parents of the student or any information contained therein;",
+      "highlights": [
+       [
+        0,
+        85
+       ]
+      ]
+     }
+    ],
+    "word_count": 35
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-i",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_i"
+   }
+  },
+  {
+   "id": "ferpa-acd8b6da4d15",
+   "question": "If a third party outside a school receives personal information from education records and permits another party to access it without written parental consent, for how long must the school be prohibited from allowing that third party further access to education records information?",
+   "answer": "The school must be prohibited from giving that third party access to education records information for a period of not less than five years.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(4)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(4)(B)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(4)(B)",
+      "heading": null,
+      "text": "With respect to this subsection, personal information shall only be transferred to a third party on the condition that such party will not permit any other party to have access to such information without the written consent of the parents of the student. If a third party outside the educational agency or institution permits access to information in violation of paragraph (2)(A), or fails to destroy information in violation of paragraph (1)(F), the educational agency or institution shall be prohibited from permitting access to information from education records to that third party for a period of not less than five years.",
+      "highlights": [
+       [
+        449,
+        628
+       ]
+      ]
+     }
+    ],
+    "word_count": 101
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-4-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_4_B"
+   }
+  },
+  {
+   "id": "ferpa-ab46cf20aea1",
+   "question": "May a college require an applicant to waive their right of access to confidential recommendation letters as a condition of being admitted?",
+   "answer": "No. Such waivers may not be required as a condition for admission to, receipt of financial aid from, or receipt of any other services or benefits from the agency or institution.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(D)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(D)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(D)",
+      "heading": null,
+      "text": "A student or a person applying for admission may waive his right of access to confidential statements described in clause (iii) of subparagraph (C), except that such waiver shall apply to recommendations only if (i) the student is, upon request, notified of the names of all persons making confidential recommendations and (ii) such recommendations are used solely for the purpose for which they were specifically intended. Such waivers may not be required as a condition for admission to, receipt of financial aid from, or receipt of any other services or benefits from such agency or institution.",
+      "highlights": [
+       [
+        424,
+        598
+       ]
+      ]
+     }
+    ],
+    "word_count": 96
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-D",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_D"
+   }
+  },
+  {
+   "id": "ferpa-4294191ba2b6",
+   "question": "If a school has a policy of releasing students' personally identifiable education records to outside parties without written parental consent, does that make the school ineligible for funds under any applicable program (subject only to specified exceptions)?",
+   "answer": "Yes. Funds are withheld from an educational agency or institution that has a policy or practice of releasing education records or personally identifiable information (other than directory information) without parental written consent, unless the recipient falls within one of the listed exceptions.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     }
+    ],
+    "word_count": 97
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1"
+   }
+  },
+  {
+   "id": "ferpa-69c00535a2fa",
+   "question": "Does the general right of students at postsecondary institutions to inspect and review their education records extend to their parents' financial records?",
+   "answer": "No. The provision that grants access to education records does not operate to make certain materials available to students at institutions of postsecondary education, including financial records of the parents of the student or any information contained therein.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     }
+    ],
+    "word_count": 22
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C"
+   }
+  },
+  {
+   "id": "ferpa-6f44a86ca57b",
+   "question": "Besides parents, to which two categories of persons is a school's record of who has requested or obtained access to a student's education records required to be made available?",
+   "answer": "It must be available to the school official and his assistants who are responsible for the custody of such records, and to persons or organizations authorized under clauses (A) and (C) of paragraph (1) as a means of auditing the operation of the system.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(4)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(4)(A)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(4)(A)",
+      "heading": null,
+      "text": "Each educational agency or institution shall maintain a record, kept with the education records of each student, which will indicate all individuals (other than those specified in paragraph (1)(A) of this subsection), agencies, or organizations which have requested or obtained access to a student’s education records maintained by such educational agency or institution, and which will indicate specifically the legitimate interest that each such person, agency, or organization has in obtaining this information. Such record of access shall be available only to parents, to the school official and his assistants who are responsible for the custody of such records, and to persons or organizations authorized in, and under the conditions of, clauses (A) and (C) of paragraph (1) as a means of auditing the operation of the system.",
+      "highlights": [
+       [
+        515,
+        832
+       ]
+      ]
+     }
+    ],
+    "word_count": 128
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-4-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_4_A"
+   }
+  },
+  {
+   "id": "ferpa-1bb1b1d54fe2",
+   "question": "If a school discloses a student's education records without written parental consent to officials of another school where the student intends to enroll, what conditions must be satisfied for that disclosure to be permitted?",
+   "answer": "The student's parents must be notified of the transfer, be given a copy of the record if they want one, and have an opportunity for a hearing to challenge the content of the record.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(1)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(B)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(B)",
+      "heading": null,
+      "text": "officials of other schools or school systems in which the student seeks or intends to enroll, upon condition that the student’s parents be notified of the transfer, receive a copy of the record if desired, and have an opportunity for a hearing to challenge the content of the record;",
+      "highlights": [
+       [
+        0,
+        282
+       ]
+      ]
+     }
+    ],
+    "word_count": 146
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_B"
+   }
+  },
+  {
+   "id": "ferpa-edc6c8a303ce",
+   "question": "If a postsecondary student has signed a waiver of access in accordance with the applicable waiver provision, must a postsecondary institution make confidential recommendations available to that student?",
+   "answer": "No. Confidential recommendations are excluded from the materials that must be made available to the student when the student has signed such a waiver.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(iii)",
+      "heading": null,
+      "text": "if the student has signed a waiver of the student’s right of access under this subsection in accordance with subparagraph (D), confidential recommendations—",
+      "highlights": [
+       [
+        0,
+        156
+       ]
+      ]
+     }
+    ],
+    "word_count": 45
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-iii",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_iii"
+   }
+  },
+  {
+   "id": "ferpa-c8c32c79ebb6",
+   "question": "If a postsecondary student has signed a waiver of access in accordance with the applicable waiver procedure, does the general right to inspect and review education records extend to confidential recommendations concerning the receipt of an honor or honorary recognition?",
+   "answer": "No. Where the student has signed such a waiver, the confidential recommendations respecting receipt of an honor or honorary recognition are excluded from the materials made available to postsecondary students under the general access right.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(III)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(III)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)(iii)",
+      "heading": null,
+      "text": "if the student has signed a waiver of the student’s right of access under this subsection in accordance with subparagraph (D), confidential recommendations—",
+      "highlights": [
+       [
+        0,
+        156
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(iii)(III)",
+      "heading": null,
+      "text": "respecting the receipt of an honor or honorary recognition.",
+      "highlights": [
+       [
+        0,
+        59
+       ]
+      ]
+     }
+    ],
+    "word_count": 54
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-iii-III",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_iii_III"
+   }
+  },
+  {
+   "id": "ferpa-a96590c46e5d",
+   "question": "If a parent is a party to a court proceeding involving child abuse and neglect and the compliance order is issued in the context of that proceeding, must the educational institution give the parent additional notice before complying with the order?",
+   "answer": "No. When a parent is a party to a court proceeding involving child abuse and neglect or dependency matters and the order is issued in that proceeding's context, additional notice to the parent by the educational agency or institution is not required.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(2)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(2)(B)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(2)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of releasing, or providing access to, any personally identifiable information in education records other than directory information, or as is permitted under paragraph (1) of this subsection, unless—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(2)(B)",
+      "heading": null,
+      "text": "except as provided in paragraph (1)(J), such information is furnished in compliance with judicial order, or pursuant to any lawfully issued subpoena, upon condition that parents and the students are notified of all such orders or subpoenas in advance of the compliance therewith by the educational institution or agency, except when a parent is a party to a court proceeding involving child abuse and neglect (as defined in section 3 of the Child Abuse Prevention and Treatment Act (42 U.S.C. 5101 note)) or dependency matters, and the order is issued in the context of that proceeding, additional notice to the parent by the educational agency or institution is not required.",
+      "highlights": [
+       [
+        321,
+        675
+       ]
+      ]
+     }
+    ],
+    "word_count": 160
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-2-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_2_B"
+   }
+  },
+  {
+   "id": "ferpa-dd298b0fe770",
+   "question": "Under a federal rule tying school funding to records-privacy consent, is written parental consent required before an educational institution releases a student's education records to the parents of that student, if the student is a dependent as defined for federal income tax purposes?",
+   "answer": "No. Parents of a dependent student, as defined in the tax code, are among the parties to whom education records may be released without written parental consent.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(H)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(H)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(H)",
+      "heading": null,
+      "text": "parents of a dependent student of such parents, as defined in section 152 of title 26;",
+      "highlights": [
+       [
+        0,
+        85
+       ]
+      ]
+     }
+    ],
+    "word_count": 113
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-H",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_H"
+   }
+  },
+  {
+   "id": "ferpa-eda3cb34dc7c",
+   "question": "If an educational agency releases personally identifiable information from a student's education records based on written parental consent, what three items must that consent specify?",
+   "answer": "The written consent must specify the records to be released, the reasons for such release, and to whom the records will be released.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(2)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(2)(A)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(2)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of releasing, or providing access to, any personally identifiable information in education records other than directory information, or as is permitted under paragraph (1) of this subsection, unless—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(2)(A)",
+      "heading": null,
+      "text": "there is written consent from the student’s parents specifying records to be released, the reasons for such release, and to whom, and with a copy of the records to be released to the student’s parents and the student if desired by the parents, or",
+      "highlights": [
+       [
+        0,
+        128
+       ]
+      ]
+     }
+    ],
+    "word_count": 94
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-2-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_2_A"
+   }
+  },
+  {
+   "id": "ferpa-5dc17fe46129",
+   "question": "After a school gives public notice of the categories of directory information it has designated, must it provide a reasonable period of time before disclosing that information so that a parent can object to release of any or all of it without the parent's prior consent?",
+   "answer": "Yes. The school must allow a reasonable period of time after giving such notice for a parent to inform it that any or all of the designated information should not be released without the parent's prior consent.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(5)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(5)(B)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(5)(B)",
+      "heading": null,
+      "text": "Any educational agency or institution making public directory information shall give public notice of the categories of information which it has designated as such information with respect to each student attending the institution or agency and shall allow a reasonable period of time after such notice has been given for a parent to inform the institution or agency that any or all of the information designated should not be released without the parent’s prior consent.",
+      "highlights": [
+       [
+        245,
+        470
+       ]
+      ]
+     }
+    ],
+    "word_count": 75
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-5-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_5_B"
+   }
+  },
+  {
+   "id": "ferpa-e5270f0679be",
+   "question": "If a postsecondary student has signed a valid waiver of access to confidential recommendations, does that waiver extend to a confidential recommendation concerning an application for employment?",
+   "answer": "Yes. A signed waiver of the right of access covers confidential recommendations respecting an application for employment, so such materials are not required to be made available to the student.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(II)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(II)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)(iii)",
+      "heading": null,
+      "text": "if the student has signed a waiver of the student’s right of access under this subsection in accordance with subparagraph (D), confidential recommendations—",
+      "highlights": [
+       [
+        0,
+        156
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(iii)(II)",
+      "heading": null,
+      "text": "respecting an application for employment, and",
+      "highlights": [
+       [
+        0,
+        45
+       ]
+      ]
+     }
+    ],
+    "word_count": 51
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-iii-II",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_iii_II"
+   }
+  },
+  {
+   "id": "ferpa-36b698124c0c",
+   "question": "If a postsecondary student has signed a valid waiver of access to confidential recommendations, does a rule that otherwise makes education records available to students apply to confidential recommendations concerning that student's admission to an educational agency or institution?",
+   "answer": "No. Where the student has signed such a waiver, that rule does not operate to make available confidential recommendations respecting admission to any educational agency or institution.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(I)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(C)(iii)(I)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)",
+      "heading": null,
+      "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+      "highlights": [
+       [
+        0,
+        154
+       ]
+      ]
+     },
+     {
+      "role": "lead_in",
+      "label": "(a)(1)(C)(iii)",
+      "heading": null,
+      "text": "if the student has signed a waiver of the student’s right of access under this subsection in accordance with subparagraph (D), confidential recommendations—",
+      "highlights": [
+       [
+        0,
+        156
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(a)(1)(C)(iii)(I)",
+      "heading": null,
+      "text": "respecting admission to any educational agency or institution,",
+      "highlights": [
+       [
+        0,
+        62
+       ]
+      ]
+     }
+    ],
+    "word_count": 53
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-C-iii-I",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_C_iii_I"
+   }
+  },
+  {
+   "id": "ferpa-485e667338d6",
+   "question": "May federal program funds be provided to a State educational agency that has a policy effectively preventing parents from inspecting and reviewing their children's education records maintained by that State educational agency?",
+   "answer": "No. Such funds shall not be made available to a State educational agency that has a policy of denying, or that effectively prevents, parents from inspecting and reviewing the education records it maintains on their children who are or have been in attendance at a school subject to these requirements.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(1)(B)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(B)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(B)",
+      "heading": null,
+      "text": "No funds under any applicable program shall be made available to any State educational agency (whether or not that agency is an educational agency or institution under this section) that has a policy of denying, or effectively prevents, the parents of students the right to inspect and review the education records maintained by the State educational agency on their children who are or have been in attendance at any school of an educational agency or institution that is subject to the provisions of this section.",
+      "highlights": [
+       [
+        0,
+        375
+       ]
+      ]
+     }
+    ],
+    "word_count": 85
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-B",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_B"
+   }
+  },
+  {
+   "id": "ferpa-d0bb69f1324f",
+   "question": "Can a school teacher who has been determined to have a legitimate educational interest in a student, including an interest related to that child's own education, be given access to the student's education records without written parental consent?",
+   "answer": "Yes. Other school officials, including teachers within the educational institution or local educational agency, who have been determined by the agency or institution to have legitimate educational interests, including the educational interests of the child for whom consent would otherwise be required, may access such records without written parental consent.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(A)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        332,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(A)",
+      "heading": null,
+      "text": "other school officials, including teachers within the educational institution or local educational agency, who have been determined by such agency or institution to have legitimate educational interests, including the educational interests of the child for whom consent would otherwise be required;",
+      "highlights": [
+       [
+        0,
+        297
+       ]
+      ]
+     }
+    ],
+    "word_count": 138
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_A"
+   }
+  },
+  {
+   "id": "ferpa-fb45bdf5b509",
+   "question": "When State educational authorities collect personally identifiable student data to audit a federally supported education program, and collection of such data is not specifically authorized by federal law, what must happen to that data once it is no longer needed for the audit and enforcement purposes?",
+   "answer": "It must be destroyed once it is no longer needed for the audit, evaluation, and enforcement of federal legal requirements.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(b)(3)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(3)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(3)",
+      "heading": null,
+      "text": "Nothing contained in this section shall preclude authorized representatives of (A) the Comptroller General of the United States, (B) the Secretary, or (C) State educational authorities from having access to student or other records which may be necessary in connection with the audit and evaluation of Federally-supported education programs, or in connection with the enforcement of the Federal legal requirements which relate to such programs: Provided, That except when collection of personally identifiable information is specifically authorized by Federal law, any data collected by such officials shall be protected in a manner which will not permit the personal identification of students and their parents by other than those officials, and such personally identifiable data shall be destroyed when no longer needed for such audit, evaluation, and enforcement of Federal legal requirements.",
+      "highlights": [
+       [
+        748,
+        896
+       ]
+      ]
+     }
+    ],
+    "word_count": 131
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-3",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_3"
+   }
+  },
+  {
+   "id": "ferpa-a5d3106ca006",
+   "question": "If a document containing information about a student is kept by a private tutoring company that has no relationship with any school and was never acting on behalf of a school, can that document qualify as an education record under the requirement that such records be maintained by an educational agency or institution or a person acting for it?",
+   "answer": "No. The requirement covers only records maintained by an educational agency or institution or by a person acting for such agency or institution, so records kept by an unaffiliated party do not meet this element.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(a)(4)(A)(ii)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(4)(A)(ii)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(a)(4)(A)",
+      "heading": null,
+      "text": "For the purposes of this section, the term “education records” means, except as may be provided otherwise in subparagraph (B), those records, files, documents, and other materials which—",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(a)(4)(A)(ii)",
+      "heading": null,
+      "text": "are maintained by an educational agency or institution or by a person acting for such agency or institution.",
+      "highlights": [
+       [
+        0,
+        108
+       ]
+      ]
+     }
+    ],
+    "word_count": 46
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-4-A-ii",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_4_A_ii"
+   }
+  },
+  {
+   "id": "ferpa-f2a9e9c8b662",
+   "question": "May an educational institution release personally identifiable information from a student's education records without parental consent to appropriate persons in connection with an emergency, if the information is necessary to protect the health or safety of the student or other persons?",
+   "answer": "Yes. Such disclosure to appropriate persons is permitted without written parental consent when necessary to protect the health or safety of the student or other persons in connection with an emergency, subject to regulations of the Secretary.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(I)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(I)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(I)",
+      "heading": null,
+      "text": "subject to regulations of the Secretary, in connection with an emergency, appropriate persons if the knowledge of such information is necessary to protect the health or safety of the student or other persons;",
+      "highlights": [
+       [
+        0,
+        208
+       ]
+      ]
+     }
+    ],
+    "word_count": 130
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-I",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_I"
+   }
+  },
+  {
+   "id": "ferpa-47f7c32d554f",
+   "question": "May an educational institution release personally identifiable information from a student's education records to accrediting organizations without written parental consent, if the disclosure is made to carry out the organizations' accrediting functions?",
+   "answer": "Yes. Disclosure without written parental consent is permitted to accrediting organizations in order to carry out their accrediting functions.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(G)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(G)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": [
+       [
+        0,
+        448
+       ]
+      ]
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(G)",
+      "heading": null,
+      "text": "accrediting organizations in order to carry out their accrediting functions;",
+      "highlights": [
+       [
+        0,
+        76
+       ]
+      ]
+     }
+    ],
+    "word_count": 107
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-G",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_G"
+   }
+  },
+  {
+   "id": "ferpa-fdc4e710d5f2",
+   "question": "Can an educational institution disclose personally identifiable student information without written parental consent to an outside organization conducting a study on its behalf to validate predictive tests, if the study is designed so that only representatives of that organization can personally identify the students, and the information will be destroyed once no longer needed for that purpose?",
+   "answer": "Yes. Such disclosure is permitted to organizations conducting studies for or on behalf of educational agencies or institutions for purposes such as developing or validating predictive tests, provided the studies do not permit personal identification of students by persons other than the organization's representatives and the information is destroyed when no longer needed.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(F)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(F)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(F)",
+      "heading": null,
+      "text": "organizations conducting studies for, or on behalf of, educational agencies or institutions for the purpose of developing, validating, or administering predictive tests, administering student aid programs, and improving instruction, if such studies are conducted in such a manner as will not permit the personal identification of students and their parents by persons other than representatives of such organizations and such information will be destroyed when no longer needed for the purpose for which it is conducted;",
+      "highlights": [
+       [
+        0,
+        519
+       ]
+      ]
+     }
+    ],
+    "word_count": 173
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-F",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_F"
+   }
+  },
+  {
+   "id": "ferpa-e8c6ec34f5ba",
+   "question": "Does allowing state and local educational officials access to student records for auditing or evaluating a federally or state supported education program violate the general prohibition on releasing personally identifiable education records without parental consent?",
+   "answer": "No. Access necessary for auditing or evaluating a federally or state supported education program, or for enforcing federal legal requirements related to that program, is not prohibited, provided it meets the conditions specified in the proviso governing such audit and evaluation access.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(5)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(5)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(b)(5)",
+      "heading": null,
+      "text": "Nothing in this section shall be construed to prohibit State and local educational officials from having access to student or other records which may be necessary in connection with the audit and evaluation of any federally or State supported education program or in connection with the enforcement of the Federal legal requirements which relate to any such program, subject to the conditions specified in the proviso in paragraph (3).",
+      "highlights": [
+       [
+        0,
+        435
+       ]
+      ]
+     }
+    ],
+    "word_count": 69
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-5",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_5"
+   }
+  },
+  {
+   "id": "ferpa-c41329ca0411",
+   "question": "If a court orders that an educational institution not disclose to anyone the existence of a law enforcement subpoena served on it seeking student records, may the court impose that nondisclosure order without any special showing by the party seeking it?",
+   "answer": "No. The court or other issuing agency may order nondisclosure of the subpoena's existence or contents only for good cause shown.",
+   "answer_type": "yes_no",
+   "citation": "20 U.S.C. § 1232g(b)(1)(J)(ii)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(b)(1)(J)(ii)",
+    "segments": [
+     {
+      "role": "lead_in",
+      "label": "(b)(1)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+      "highlights": []
+     },
+     {
+      "role": "primary",
+      "label": "(b)(1)(J)(ii)",
+      "heading": null,
+      "text": "the entity or persons designated in any other subpoena issued for a law enforcement purpose, in which case the court or other issuing agency may order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished in response to the subpoena;",
+      "highlights": [
+       [
+        107,
+        462
+       ]
+      ]
+     }
+    ],
+    "word_count": 173
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-b-1-J-ii",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#b_1_J_ii"
+   }
+  },
+  {
+   "id": "ferpa-7a422ee8c085",
+   "question": "What is the maximum number of days an educational agency or institution may take to grant a parent's request to inspect and review their child's education records?",
+   "answer": "Forty-five days after the request has been made.",
+   "answer_type": "short_answer",
+   "citation": "20 U.S.C. § 1232g(a)(1)(A)",
+   "provision": {
+    "citation": "20 U.S.C. § 1232g(a)(1)(A)",
+    "segments": [
+     {
+      "role": "primary",
+      "label": "(a)(1)(A)",
+      "heading": null,
+      "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy of denying, or which effectively prevents, the parents of students who are or have been in attendance at a school of such agency or at such institution, as the case may be, the right to inspect and review the education records of their children. If any material or document in the education record of a student includes information on more than one student, the parents of one of such students shall have the right to inspect and review only such part of such material or document as relates to such student or to be informed of the specific information contained in such part of such material. Each educational agency or institution shall establish appropriate procedures for the granting of a request by parents for access to the education records of their children within a reasonable period of time, but in no case more than forty-five days after the request has been made.",
+      "highlights": [
+       [
+        930,
+        998
+       ]
+      ]
+     }
+    ],
+    "word_count": 172
+   },
+   "section_key": "20-1232g",
+   "primary_node_id": "usc20-1232g-a-1-A",
+   "links": {
+    "house": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1232g&num=0&edition=prelim",
+    "cornell": "https://www.law.cornell.edu/uscode/text/20/1232g#a_1_A"
+   }
+  }
+ ],
+ "sections": {
+  "20-1232g": {
+   "key": "20-1232g",
+   "citation": "20 U.S.C. § 1232g",
+   "heading": "Family educational and privacy rights",
+   "body": [
+    {
+     "node_id": "usc20-1232g-a",
+     "label": "(a)",
+     "heading": "Conditions for availability of funds to educational agencies or institutions; inspection and review of education records; specific information to be made available; procedure for access to education records; reasonableness of time for such access; hearings; written explanations by parents; definitions",
+     "text": "",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-A",
+     "label": "(a)(1)(A)",
+     "heading": null,
+     "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy of denying, or which effectively prevents, the parents of students who are or have been in attendance at a school of such agency or at such institution, as the case may be, the right to inspect and review the education records of their children. If any material or document in the education record of a student includes information on more than one student, the parents of one of such students shall have the right to inspect and review only such part of such material or document as relates to such student or to be informed of the specific information contained in such part of such material. Each educational agency or institution shall establish appropriate procedures for the granting of a request by parents for access to the education records of their children within a reasonable period of time, but in no case more than forty-five days after the request has been made.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-B",
+     "label": "(a)(1)(B)",
+     "heading": null,
+     "text": "No funds under any applicable program shall be made available to any State educational agency (whether or not that agency is an educational agency or institution under this section) that has a policy of denying, or effectively prevents, the parents of students the right to inspect and review the education records maintained by the State educational agency on their children who are or have been in attendance at any school of an educational agency or institution that is subject to the provisions of this section.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C",
+     "label": "(a)(1)(C)",
+     "heading": null,
+     "text": "The first sentence of subparagraph (A) shall not operate to make available to students in institutions of postsecondary education the following materials:",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-i",
+     "label": "(a)(1)(C)(i)",
+     "heading": null,
+     "text": "financial records of the parents of the student or any information contained therein;",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-ii",
+     "label": "(a)(1)(C)(ii)",
+     "heading": null,
+     "text": "confidential letters and statements of recommendation, which were placed in the education records prior to January 1, 1975, if such letters or statements are not used for purposes other than those for which they were specifically intended;",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-iii",
+     "label": "(a)(1)(C)(iii)",
+     "heading": null,
+     "text": "if the student has signed a waiver of the student’s right of access under this subsection in accordance with subparagraph (D), confidential recommendations—",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-iii-I",
+     "label": "(a)(1)(C)(iii)(I)",
+     "heading": null,
+     "text": "respecting admission to any educational agency or institution,",
+     "depth": 5,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-iii-II",
+     "label": "(a)(1)(C)(iii)(II)",
+     "heading": null,
+     "text": "respecting an application for employment, and",
+     "depth": 5,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-C-iii-III",
+     "label": "(a)(1)(C)(iii)(III)",
+     "heading": null,
+     "text": "respecting the receipt of an honor or honorary recognition.",
+     "depth": 5,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-1-D",
+     "label": "(a)(1)(D)",
+     "heading": null,
+     "text": "A student or a person applying for admission may waive his right of access to confidential statements described in clause (iii) of subparagraph (C), except that such waiver shall apply to recommendations only if (i) the student is, upon request, notified of the names of all persons making confidential recommendations and (ii) such recommendations are used solely for the purpose for which they were specifically intended. Such waivers may not be required as a condition for admission to, receipt of financial aid from, or receipt of any other services or benefits from such agency or institution.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-2",
+     "label": "(a)(2)",
+     "heading": null,
+     "text": "No funds shall be made available under any applicable program to any educational agency or institution unless the parents of students who are or have been in attendance at a school of such agency or at such institution are provided an opportunity for a hearing by such agency or institution, in accordance with regulations of the Secretary, to challenge the content of such student’s education records, in order to insure that the records are not inaccurate, misleading, or otherwise in violation of the privacy rights of students, and to provide an opportunity for the correction or deletion of any such inaccurate, misleading or otherwise inappropriate data contained therein and to insert into such records a written explanation of the parents respecting the content of such records.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-3",
+     "label": "(a)(3)",
+     "heading": null,
+     "text": "For the purposes of this section the term “educational agency or institution” means any public or private agency or institution which is the recipient of funds under any applicable program.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-A",
+     "label": "(a)(4)(A)",
+     "heading": null,
+     "text": "For the purposes of this section, the term “education records” means, except as may be provided otherwise in subparagraph (B), those records, files, documents, and other materials which—",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-A-i",
+     "label": "(a)(4)(A)(i)",
+     "heading": null,
+     "text": "contain information directly related to a student; and",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-A-ii",
+     "label": "(a)(4)(A)(ii)",
+     "heading": null,
+     "text": "are maintained by an educational agency or institution or by a person acting for such agency or institution.",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-B",
+     "label": "(a)(4)(B)",
+     "heading": null,
+     "text": "The term “education records” does not include—",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-B-i",
+     "label": "(a)(4)(B)(i)",
+     "heading": null,
+     "text": "records of instructional, supervisory, and administrative personnel and educational personnel ancillary thereto which are in the sole possession of the maker thereof and which are not accessible or revealed to any other person except a substitute;",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-B-ii",
+     "label": "(a)(4)(B)(ii)",
+     "heading": null,
+     "text": "records maintained by a law enforcement unit of the educational agency or institution that were created by that law enforcement unit for the purpose of law enforcement;",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-B-iii",
+     "label": "(a)(4)(B)(iii)",
+     "heading": null,
+     "text": "in the case of persons who are employed by an educational agency or institution but who are not in attendance at such agency or institution, records made and maintained in the normal course of business which relate exclusively to such person in that person’s capacity as an employee and are not available for use for any other purpose; or",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-4-B-iv",
+     "label": "(a)(4)(B)(iv)",
+     "heading": null,
+     "text": "records on a student who is eighteen years of age or older, or is attending an institution of postsecondary education, which are made or maintained by a physician, psychiatrist, psychologist, or other recognized professional or paraprofessional acting in his professional or paraprofessional capacity, or assisting in that capacity, and which are made, maintained, or used only in connection with the provision of treatment to the student, and are not available to anyone other than persons providing such treatment, except that such records can be personally reviewed by a physician or other appropriate professional of the student’s choice.",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-5-A",
+     "label": "(a)(5)(A)",
+     "heading": null,
+     "text": "For the purposes of this section the term “directory information” relating to a student includes the following: the student’s name, address, telephone listing, date and place of birth, major field of study, participation in officially recognized activities and sports, weight and height of members of athletic teams, dates of attendance, degrees and awards received, and the most recent previous educational agency or institution attended by the student.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-5-B",
+     "label": "(a)(5)(B)",
+     "heading": null,
+     "text": "Any educational agency or institution making public directory information shall give public notice of the categories of information which it has designated as such information with respect to each student attending the institution or agency and shall allow a reasonable period of time after such notice has been given for a parent to inform the institution or agency that any or all of the information designated should not be released without the parent’s prior consent.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-a-6",
+     "label": "(a)(6)",
+     "heading": null,
+     "text": "For the purposes of this section, the term “student” includes any person with respect to whom an educational agency or institution maintains education records or personally identifiable information, but does not include a person who has not been in attendance at such agency or institution.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b",
+     "label": "(b)",
+     "heading": "Release of education records; parental consent requirement; exceptions; compliance with judicial orders and subpoenas; audit and evaluation of federally-supported education programs; recordkeeping",
+     "text": "",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1",
+     "label": "(b)(1)",
+     "heading": null,
+     "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of permitting the release of education records (or personally identifiable information contained therein other than directory information, as defined in paragraph (5) of subsection (a)) of students without the written consent of their parents to any individual, agency, or organization, other than to the following— Nothing in subparagraph (E) of this paragraph shall prevent a State from further limiting the number or type of State or local officials who will continue to have access thereunder.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-A",
+     "label": "(b)(1)(A)",
+     "heading": null,
+     "text": "other school officials, including teachers within the educational institution or local educational agency, who have been determined by such agency or institution to have legitimate educational interests, including the educational interests of the child for whom consent would otherwise be required;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-B",
+     "label": "(b)(1)(B)",
+     "heading": null,
+     "text": "officials of other schools or school systems in which the student seeks or intends to enroll, upon condition that the student’s parents be notified of the transfer, receive a copy of the record if desired, and have an opportunity for a hearing to challenge the content of the record;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-C-i",
+     "label": "(b)(1)(C)(i)",
+     "heading": null,
+     "text": "authorized representatives of (I) the Comptroller General of the United States, (II) the Secretary, or (III) State educational authorities, under the conditions set forth in paragraph (3), or (ii) authorized representatives of the Attorney General for law enforcement purposes under the same conditions as apply to the Secretary under paragraph (3);",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-D",
+     "label": "(b)(1)(D)",
+     "heading": null,
+     "text": "in connection with a student’s application for, or receipt of, financial aid;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-E",
+     "label": "(b)(1)(E)",
+     "heading": null,
+     "text": "State and local officials or authorities to whom such information is specifically allowed to be reported or disclosed pursuant to State statute adopted—",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-E-i",
+     "label": "(b)(1)(E)(i)",
+     "heading": null,
+     "text": "before November 19, 1974, if the allowed reporting or disclosure concerns the juvenile justice system and such system’s ability to effectively serve the student whose records are released, or",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-E-ii",
+     "label": "(b)(1)(E)(ii)",
+     "heading": null,
+     "text": "after November 19, 1974, if—",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-E-ii-I",
+     "label": "(b)(1)(E)(ii)(I)",
+     "heading": null,
+     "text": "the allowed reporting or disclosure concerns the juvenile justice system and such system’s ability to effectively serve, prior to adjudication, the student whose records are released; and",
+     "depth": 5,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-E-ii-II",
+     "label": "(b)(1)(E)(ii)(II)",
+     "heading": null,
+     "text": "the officials and authorities to whom such information is disclosed certify in writing to the educational agency or institution that the information will not be disclosed to any other party except as provided under State law without the prior written consent of the parent of the student.11 So in original. The period probably should be a semicolon.",
+     "depth": 5,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-F",
+     "label": "(b)(1)(F)",
+     "heading": null,
+     "text": "organizations conducting studies for, or on behalf of, educational agencies or institutions for the purpose of developing, validating, or administering predictive tests, administering student aid programs, and improving instruction, if such studies are conducted in such a manner as will not permit the personal identification of students and their parents by persons other than representatives of such organizations and such information will be destroyed when no longer needed for the purpose for which it is conducted;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-G",
+     "label": "(b)(1)(G)",
+     "heading": null,
+     "text": "accrediting organizations in order to carry out their accrediting functions;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-H",
+     "label": "(b)(1)(H)",
+     "heading": null,
+     "text": "parents of a dependent student of such parents, as defined in section 152 of title 26;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-I",
+     "label": "(b)(1)(I)",
+     "heading": null,
+     "text": "subject to regulations of the Secretary, in connection with an emergency, appropriate persons if the knowledge of such information is necessary to protect the health or safety of the student or other persons;",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-J-i",
+     "label": "(b)(1)(J)(i)",
+     "heading": null,
+     "text": "the entity or persons designated in a Federal grand jury subpoena, in which case the court shall order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished to the grand jury in response to the subpoena; and",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-J-ii",
+     "label": "(b)(1)(J)(ii)",
+     "heading": null,
+     "text": "the entity or persons designated in any other subpoena issued for a law enforcement purpose, in which case the court or other issuing agency may order, for good cause shown, the educational agency or institution (and any officer, director, employee, agent, or attorney for such agency or institution) on which the subpoena is served, to not disclose to any person the existence or contents of the subpoena or any information furnished in response to the subpoena;",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-K",
+     "label": "(b)(1)(K)",
+     "heading": null,
+     "text": "the Secretary of Agriculture, or authorized representative from the Food and Nutrition Service or contractors acting on behalf of the Food and Nutrition Service, for the purposes of conducting program monitoring, evaluations, and performance measurements of State and local educational and other agencies and institutions receiving funding or providing benefits of 1 or more programs authorized under the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.) or the Child Nutrition Act of 1966 (42 U.S.C. 1771 et seq.) for which the results will be reported in an aggregate form that does not identify any individual, on the conditions that—",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-K-i",
+     "label": "(b)(1)(K)(i)",
+     "heading": null,
+     "text": "any data collected under this subparagraph shall be protected in a manner that will not permit the personal identification of students and their parents by other than the authorized representatives of the Secretary; and",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-K-ii",
+     "label": "(b)(1)(K)(ii)",
+     "heading": null,
+     "text": "any personally identifiable data shall be destroyed when the data are no longer needed for program monitoring, evaluations, and performance measurements; and",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-1-L",
+     "label": "(b)(1)(L)",
+     "heading": null,
+     "text": "an agency caseworker or other representative of a State or local child welfare agency, or tribal organization (as defined in section 5304 of title 25), who has the right to access a student’s case plan, as defined and determined by the State or tribal organization, when such agency or organization is legally responsible, in accordance with State or tribal law, for the care and protection of the student, provided that the education records, or the personally identifiable information contained in such records, of the student will not be disclosed by such agency or organization, except to an individual or entity engaged in addressing the student’s education needs and authorized by such agency or organization to receive such disclosure and such disclosure is consistent with the State or tribal laws applicable to protecting the confidentiality of a student’s education records.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-2",
+     "label": "(b)(2)",
+     "heading": null,
+     "text": "No funds shall be made available under any applicable program to any educational agency or institution which has a policy or practice of releasing, or providing access to, any personally identifiable information in education records other than directory information, or as is permitted under paragraph (1) of this subsection, unless—",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-2-A",
+     "label": "(b)(2)(A)",
+     "heading": null,
+     "text": "there is written consent from the student’s parents specifying records to be released, the reasons for such release, and to whom, and with a copy of the records to be released to the student’s parents and the student if desired by the parents, or",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-2-B",
+     "label": "(b)(2)(B)",
+     "heading": null,
+     "text": "except as provided in paragraph (1)(J), such information is furnished in compliance with judicial order, or pursuant to any lawfully issued subpoena, upon condition that parents and the students are notified of all such orders or subpoenas in advance of the compliance therewith by the educational institution or agency, except when a parent is a party to a court proceeding involving child abuse and neglect (as defined in section 3 of the Child Abuse Prevention and Treatment Act (42 U.S.C. 5101 note)) or dependency matters, and the order is issued in the context of that proceeding, additional notice to the parent by the educational agency or institution is not required.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-3",
+     "label": "(b)(3)",
+     "heading": null,
+     "text": "Nothing contained in this section shall preclude authorized representatives of (A) the Comptroller General of the United States, (B) the Secretary, or (C) State educational authorities from having access to student or other records which may be necessary in connection with the audit and evaluation of Federally-supported education programs, or in connection with the enforcement of the Federal legal requirements which relate to such programs: Provided, That except when collection of personally identifiable information is specifically authorized by Federal law, any data collected by such officials shall be protected in a manner which will not permit the personal identification of students and their parents by other than those officials, and such personally identifiable data shall be destroyed when no longer needed for such audit, evaluation, and enforcement of Federal legal requirements.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-4-A",
+     "label": "(b)(4)(A)",
+     "heading": null,
+     "text": "Each educational agency or institution shall maintain a record, kept with the education records of each student, which will indicate all individuals (other than those specified in paragraph (1)(A) of this subsection), agencies, or organizations which have requested or obtained access to a student’s education records maintained by such educational agency or institution, and which will indicate specifically the legitimate interest that each such person, agency, or organization has in obtaining this information. Such record of access shall be available only to parents, to the school official and his assistants who are responsible for the custody of such records, and to persons or organizations authorized in, and under the conditions of, clauses (A) and (C) of paragraph (1) as a means of auditing the operation of the system.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-4-B",
+     "label": "(b)(4)(B)",
+     "heading": null,
+     "text": "With respect to this subsection, personal information shall only be transferred to a third party on the condition that such party will not permit any other party to have access to such information without the written consent of the parents of the student. If a third party outside the educational agency or institution permits access to information in violation of paragraph (2)(A), or fails to destroy information in violation of paragraph (1)(F), the educational agency or institution shall be prohibited from permitting access to information from education records to that third party for a period of not less than five years.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-5",
+     "label": "(b)(5)",
+     "heading": null,
+     "text": "Nothing in this section shall be construed to prohibit State and local educational officials from having access to student or other records which may be necessary in connection with the audit and evaluation of any federally or State supported education program or in connection with the enforcement of the Federal legal requirements which relate to any such program, subject to the conditions specified in the proviso in paragraph (3).",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-6-A",
+     "label": "(b)(6)(A)",
+     "heading": null,
+     "text": "Nothing in this section shall be construed to prohibit an institution of postsecondary education from disclosing, to an alleged victim of any crime of violence (as that term is defined in section 16 of title 18), or a nonforcible sex offense, the final results of any disciplinary proceeding conducted by such institution against the alleged perpetrator of such crime or offense with respect to such crime or offense.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-6-B",
+     "label": "(b)(6)(B)",
+     "heading": null,
+     "text": "Nothing in this section shall be construed to prohibit an institution of postsecondary education from disclosing the final results of any disciplinary proceeding conducted by such institution against a student who is an alleged perpetrator of any crime of violence (as that term is defined in section 16 of title 18), or a nonforcible sex offense, if the institution determines as a result of that disciplinary proceeding that the student committed a violation of the institution’s rules or policies with respect to such crime or offense.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-6-C",
+     "label": "(b)(6)(C)",
+     "heading": null,
+     "text": "For the purpose of this paragraph, the final results of any disciplinary proceeding—",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-6-C-i",
+     "label": "(b)(6)(C)(i)",
+     "heading": null,
+     "text": "shall include only the name of the student, the violation committed, and any sanction imposed by the institution on that student; and",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-6-C-ii",
+     "label": "(b)(6)(C)(ii)",
+     "heading": null,
+     "text": "may include the name of any other student, such as a victim or witness, only with the written consent of that other student.",
+     "depth": 4,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-7-A",
+     "label": "(b)(7)(A)",
+     "heading": null,
+     "text": "Nothing in this section may be construed to prohibit an educational institution from disclosing information provided to the institution under section 14071 22 See References in Text note below. of title 42 concerning registered sex offenders who are required to register under such section.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-b-7-B",
+     "label": "(b)(7)(B)",
+     "heading": null,
+     "text": "The Secretary shall take appropriate steps to notify educational institutions that disclosure of information described in subparagraph (A) is permitted.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-c",
+     "label": "(c)",
+     "heading": "Surveys or data-gathering activities; regulations",
+     "text": "Not later than 240 days after October 20, 1994, the Secretary shall adopt appropriate regulations or procedures, or identify existing regulations or procedures, which protect the rights of privacy of students and their families in connection with any surveys or data-gathering activities conducted, assisted, or authorized by the Secretary or an administrative head of an education agency. Regulations established under this subsection shall include provisions controlling the use, dissemination, and protection of such data. No survey or data-gathering activities shall be conducted by the Secretary, or an administrative head of an education agency under an applicable program, unless such activities are authorized by law.",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-d",
+     "label": "(d)",
+     "heading": "Students’ rather than parents’ permission or consent",
+     "text": "For the purposes of this section, whenever a student has attained eighteen years of age, or is attending an institution of postsecondary education, the permission or consent required of and the rights accorded to the parents of the student shall thereafter only be required of and accorded to the student.",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-e",
+     "label": "(e)",
+     "heading": "Informing parents or students of rights under this section",
+     "text": "No funds shall be made available under any applicable program to any educational agency or institution unless such agency or institution effectively informs the parents of students, or the students, if they are eighteen years of age or older, or are attending an institution of postsecondary education, of the rights accorded them by this section.",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-f",
+     "label": "(f)",
+     "heading": "Enforcement; termination of assistance",
+     "text": "The Secretary shall take appropriate actions to enforce this section and to deal with violations of this section, in accordance with this chapter, except that action to terminate assistance may be taken only if the Secretary finds there has been a failure to comply with this section, and he has determined that compliance cannot be secured by voluntary means.",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-g",
+     "label": "(g)",
+     "heading": "Office and review board; creation; functions",
+     "text": "The Secretary shall establish or designate an office and review board within the Department for the purpose of investigating, processing, reviewing, and adjudicating violations of this section and complaints which may be filed concerning alleged violations of this section. Except for the conduct of hearings, none of the functions of the Secretary under this section shall be carried out in any of the regional offices of such Department.",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-h",
+     "label": "(h)",
+     "heading": "Disciplinary records; disclosure",
+     "text": "Nothing in this section shall prohibit an educational agency or institution from—",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-h-1",
+     "label": "(h)(1)",
+     "heading": null,
+     "text": "including appropriate information in the education record of any student concerning disciplinary action taken against such student for conduct that posed a significant risk to the safety or well-being of that student, other students, or other members of the school community; or",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-h-2",
+     "label": "(h)(2)",
+     "heading": null,
+     "text": "disclosing such information to teachers and school officials, including teachers and school officials in other schools, who have legitimate educational interests in the behavior of the student.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-i",
+     "label": "(i)",
+     "heading": "Drug and alcohol violation disclosures",
+     "text": "",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-i-1",
+     "label": "(i)(1)",
+     "heading": "In general",
+     "text": "Nothing in this Act or the Higher Education Act of 1965 [20 U.S.C. 1001 et seq.] shall be construed to prohibit an institution of higher education from disclosing, to a parent or legal guardian of a student, information regarding any violation of any Federal, State, or local law, or of any rule or policy of the institution, governing the use or possession of alcohol or a controlled substance, regardless of whether that information is contained in the student’s education records, if—",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-i-1-A",
+     "label": "(i)(1)(A)",
+     "heading": null,
+     "text": "the student is under the age of 21; and",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-i-1-B",
+     "label": "(i)(1)(B)",
+     "heading": null,
+     "text": "the institution determines that the student has committed a disciplinary violation with respect to such use or possession.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-i-2",
+     "label": "(i)(2)",
+     "heading": "State law regarding disclosure",
+     "text": "Nothing in paragraph (1) shall be construed to supersede any provision of State law that prohibits an institution of higher education from making the disclosure described in subsection (a).",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j",
+     "label": "(j)",
+     "heading": "Investigation and prosecution of terrorism",
+     "text": "",
+     "depth": 1,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-1",
+     "label": "(j)(1)",
+     "heading": "In general",
+     "text": "Notwithstanding subsections (a) through (i) or any provision of State law, the Attorney General (or any Federal officer or employee, in a position not lower than an Assistant Attorney General, designated by the Attorney General) may submit a written application to a court of competent jurisdiction for an ex parte order requiring an educational agency or institution to permit the Attorney General (or his designee) to—",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-1-A",
+     "label": "(j)(1)(A)",
+     "heading": null,
+     "text": "collect education records in the possession of the educational agency or institution that are relevant to an authorized investigation or prosecution of an offense listed in section 2332b(g)(5)(B) of title 18, or an act of domestic or international terrorism as defined in section 2331 of that title; and",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-1-B",
+     "label": "(j)(1)(B)",
+     "heading": null,
+     "text": "for official purposes related to the investigation or prosecution of an offense described in paragraph (1)(A), retain, disseminate, and use (including as evidence at trial or in other administrative or judicial proceedings) such records, consistent with such guidelines as the Attorney General, after consultation with the Secretary, shall issue to protect confidentiality.",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-2",
+     "label": "(j)(2)",
+     "heading": "Application and approval",
+     "text": "",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-2-A",
+     "label": "(j)(2)(A)",
+     "heading": "In general.—",
+     "text": "An application under paragraph (1) shall certify that there are specific and articulable facts giving reason to believe that the education records are likely to contain information described in paragraph (1)(A).",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-2-B",
+     "label": "(j)(2)(B)",
+     "heading": null,
+     "text": "The court shall issue an order described in paragraph (1) if the court finds that the application for the order includes the certification described in subparagraph (A).",
+     "depth": 3,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-3",
+     "label": "(j)(3)",
+     "heading": "Protection of educational agency or institution",
+     "text": "An educational agency or institution that, in good faith, produces education records in accordance with an order issued under this subsection shall not be liable to any person for that production.",
+     "depth": 2,
+     "status": "operative"
+    },
+    {
+     "node_id": "usc20-1232g-j-4",
+     "label": "(j)(4)",
+     "heading": "Record-keeping",
+     "text": "Subsection (b)(4) does not apply to education records subject to a court order under this subsection.",
+     "depth": 2,
+     "status": "operative"
+    }
+   ]
+  }
+ },
+ "packet_sha256": "1c03e10ffb746b30"
+}

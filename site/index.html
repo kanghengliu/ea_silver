@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Statutory QA review</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' x='6' font-size='28' font-family='Georgia,serif' fill='%236d1f2c'>%C2%A7</text></svg>">
+</head>
+<body>
+
+<div class="banner" id="storage-banner" hidden>
+  This browser is not saving your progress. Use <b>Download answers</b> often so nothing is lost.
+</div>
+
+<header class="masthead">
+  <div class="mark">
+    <button class="law-home" id="home" title="Back to the list of statutes">
+      <span class="sigil" aria-hidden="true">§</span>
+      <span class="law" id="law-id">Statutory QA review</span>
+      <span class="full" id="law-name"></span>
+    </button>
+  </div>
+  <div class="gauge" id="gauge" hidden>
+    <div class="track"><div class="fill" id="gauge-fill"></div></div>
+    <span class="count" id="gauge-count"></span>
+  </div>
+  <div class="tools">
+    <span class="savestate" id="savestate" hidden>saved</span>
+    <button class="btn" id="download" hidden>Download answers</button>
+    <button class="btn ghost" id="import" hidden>Load a file</button>
+    <button class="btn ghost" id="theme" title="Switch between light and dark">Dark</button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<input type="file" id="file-input" accept="application/json" hidden>
+
+<script src="app.js"></script>
+</body>
+</html>

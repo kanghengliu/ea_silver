@@ -1,0 +1,20 @@
+{
+  "schema": "validation-site-manifest/1",
+  "datasets": [
+    {
+      "law_id": "FERPA",
+      "full_name": "Family Educational Rights and Privacy Act",
+      "file": "data/packet_ferpa.json",
+      "packet_sha256": "1c03e10ffb746b30",
+      "item_count": 40,
+      "question_ids": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "release_point": "119-102"
+    }
+  ]
+}

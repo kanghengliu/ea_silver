@@ -1,0 +1,13 @@
+# Reproducible from data/manifests/release_manifest_<release-point>.json —
+# download the pinned URLs and verify the recorded SHA-256s.
+data/raw/
+
+# Unblinding keys: item id -> judge score, codes, and selection rank. Kept out
+# of the repo so the annotator-facing site and the verdicts it is meant to be
+# tested against never travel together. Regenerate with the same --seed.
+data/validation/
+
+__pycache__/
+*.egg-info/
+.venv/
+.env
